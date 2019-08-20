@@ -13,3 +13,5 @@ Whenever you step forward or step back, the number of steps is calculated. Pleas
 When you are in need of help, try using reminder items. It will show you the way!
 
 If you like this game too, please leave a valuable comment. And advise us on any possible improvements. At the same time, you can also share it with your friends. It takes less time to see who is using it, and fewer steps!
+
+If you have any questions or suggestions, please issue me! Thanks!
